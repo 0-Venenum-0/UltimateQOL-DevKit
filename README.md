@@ -57,7 +57,7 @@
 | 💬 **Discord (`#feedback`)** | Обсуждение мода, вопросов по настройке и быстрый контакт | [**Присоединиться к Discord**](https://discord.gg/33n8GmnjsR) |
 | 🐛 **Багрепорт (GitHub)** | Ошибки в игре, вылеты, сломанные задачи или визуальные баги | [**Открыть багрепорт**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=bug_report.yml) |
 | 🧩 **Совместимость (GitHub)** | Запрос интеграции, добавление исключений или конфликт со сторонним модом | [**Запросить совместимость**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=compat_request.yml) |
-| 💡 **Идея / Предложение (GitHub)** | Пожелания по новым функциям и улучшениям текущих модулей | [**Предложить идею**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=feature_request.yml) |
+| 💡 **Идея / Предложение (GitHub)** | Пожелания по новым функциям и улучшениям текущих модулей | [**Предложить идею**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=bug_report.yml) |
 
 #### Как прикрепить диагностический отчёт в 1 клик:
 1. В игре перейдите в: **Настройки → Настройки модов → Ultimate QOL → Совместимость**.
@@ -115,7 +115,7 @@ Choose your preferred platform:
 | 💬 **Discord (`#feedback`)** | General discussion, setup questions, and community chat | [**Join Discord**](https://discord.gg/33n8GmnjsR) |
 | 🐛 **Bug Report (GitHub)** | In-game errors, crashes, broken jobs, or UI anomalies | [**Open Bug Report**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=bug_report.yml) |
 | 🧩 **Compatibility (GitHub)** | Integration requests, exemption registrations, or patch conflicts | [**Request Compat**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=compat_request.yml) |
-| 💡 **Feature Request (GitHub)** | Ideas and QoL enhancement proposals | [**Suggest Feature**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=feature_request.yml) |
+| 💡 **Feature Request (GitHub)** | Ideas and QoL enhancement proposals | [**Suggest Feature**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/issues/new?template=bug_report.yml) |
 
 #### How to attach the 1-click diagnostic report:
 1. In-game, navigate to: **Options → Mod Settings → Ultimate QOL → Compatibility**.
