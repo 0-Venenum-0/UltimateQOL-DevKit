@@ -3,6 +3,7 @@
 [![RimWorld 1.7](https://img.shields.io/badge/RimWorld-1.7%20(Waylith)-blue.svg)](https://rimworldgame.com/)
 [![API](https://img.shields.io/badge/API-1.3.0-green.svg)](DevKit/API_GUIDE.md)
 [![Workshop](https://img.shields.io/badge/Steam-Workshop%203865049272-orange.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272)
+[![Discord](https://discord.gg/33n8GmnjsR)]
 
 [RU Читать на русском](#-русский) | [EN Read in English](#-english)
 
