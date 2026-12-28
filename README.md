@@ -8,7 +8,7 @@
 
 ---
 
-## 🇷🇺 Русский
+## RU Русский
 
 Официальный репозиторий документации для мододелов, примеров интеграции и трекера обратной связи мода **Ultimate QOL** (`PackageId: Venenum.UltimateQOL`).
 
@@ -47,7 +47,7 @@
 
 ---
 
-## 🇬🇧 English
+## EN English
 
 Official repository for modder documentation, integration examples, and issue tracking for **Ultimate QOL** (`PackageId: Venenum.UltimateQOL`).
 
