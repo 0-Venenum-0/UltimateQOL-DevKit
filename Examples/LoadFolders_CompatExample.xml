@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+	<v1.7>
+		<li>/</li>
+		<li>1.7</li>
+		<!-- Optional compatibility sub-assembly loaded ONLY when Ultimate QOL is active -->
+		<li IfModActive="Venenum.UltimateQOL">Compat/UltimateQOL</li>
+	</v1.7>
+</loadFolders>

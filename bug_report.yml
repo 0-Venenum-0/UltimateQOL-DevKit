@@ -1,0 +1,39 @@
+name: Bug Report / Багрепорт
+description: Report a bug, conflict, or error in Ultimate QOL
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please copy the **1-click diagnostic report** from:
+        **Options → Mod Settings → Ultimate QOL → Compatibility → Copy Full Diagnostic Report**
+        *(Настройки модов → Ultimate QOL → Совместимость → Скопировать полный отчёт)*
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Что произошло?
+      description: Briefly describe the bug and steps to reproduce.
+      placeholder: Example: When I used "Mine connected" on steel ore...
+    validations:
+      required: true
+
+  - type: textarea
+    id: report
+    attributes:
+      label: Full Diagnostic Report / Полный отчёт совместимости
+      description: Paste the full report copied from the Compatibility tab (if too long for GitHub, paste a Pastebin / Gist link).
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Check / Быстрая проверка
+      options:
+        - label: I am using RimWorld 1.7 and the latest version of Ultimate QOL from Steam Workshop.
+          required: false
+        - label: I attached the diagnostic report (or Pastebin link) above.
+          required: false

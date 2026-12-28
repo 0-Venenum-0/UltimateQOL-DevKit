@@ -1,0 +1,36 @@
+name: Mod Compatibility / Совместимость с модом
+description: Request compatibility, exemption support, or API help for another mod
+title: "[Compat]: "
+labels: ["compatibility"]
+body:
+  - type: input
+    id: mod_name
+    attributes:
+      label: External Mod Name & Workshop Link / Название и ссылка на мод
+      placeholder: "Example: My Cool Mod (https://steamcommunity.com/sharedfiles/filedetails/?id=...)"
+    validations:
+      required: true
+
+  - type: input
+    id: package_id
+    attributes:
+      label: PackageId (if known)
+      placeholder: "author.modname"
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Interaction details / Описание конфликта или интеграции
+      description: Which Ultimate QOL module conflicts or what API hook/exemption do you need?
+    validations:
+      required: true
+
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostic Report (optional) / Отчёт совместимости (по желанию)
+      render: text
+    validations:
+      required: false

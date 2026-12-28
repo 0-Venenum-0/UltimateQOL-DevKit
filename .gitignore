@@ -1,0 +1,16 @@
+# Local OS / Editor junk
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.user
+*.suo
+*.log
+*.tmp
+
+# Build artifacts (do not commit compiled internals)
+bin/
+obj/
+*.pdb
+*.deps.json

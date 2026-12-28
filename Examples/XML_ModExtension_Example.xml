@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Example: Integrating custom ThingDefs with Ultimate QOL using XML only (zero C# dependency). -->
+	<!-- If a player does not have Ultimate QOL installed, RimWorld safely ignores MayRequire blocks. -->
+	<ThingDef ParentName="BuildingBase">
+		<defName>MyMod_ArcaneWorkstation</defName>
+		<label>arcane workstation</label>
+		<description>A custom workbench that stays powered on and skips contextual cleaning.</description>
+		<modExtensions>
+			<li Class="UltimateQOL.API.UQOLModExtension" MayRequire="Venenum.UltimateQOL">
+				<nonBurnableMetal>false</nonBurnableMetal>
+				<exemptFromClearDoorways>false</exemptFromClearDoorways>
+				<exemptFromContextualCleaning>true</exemptFromContextualCleaning>
+				<exemptFromLightsOut>true</exemptFromLightsOut>
+				<exemptFromInventoryHauling>false</exemptFromInventoryHauling>
+				<exemptFromChairOwnership>false</exemptFromChairOwnership>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>
