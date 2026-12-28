@@ -3,6 +3,18 @@ description: Request compatibility, exemption support, or API help for another m
 title: "[Compat]: "
 labels: ["compatibility"]
 body:
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type / Тип запроса
+      options:
+        - "Conflict / Auto-Yield needed (Конфликт / нужна уступка)"
+        - "Exemption needed: XML / API (Нужно исключение для построек/предметов)"
+        - "API Integration Question / Help (Вопрос по интеграции через API)"
+        - "Other / Другое"
+    validations:
+      required: true
+
   - type: input
     id: mod_name
     attributes:
@@ -19,11 +31,20 @@ body:
     validations:
       required: false
 
+  - type: input
+    id: harmony_id
+    attributes:
+      label: Harmony Owner ID (optional / если известен)
+      description: Helpful for targeted Force Override support.
+      placeholder: "author.modname.harmony"
+    validations:
+      required: false
+
   - type: textarea
     id: details
     attributes:
       label: Interaction details / Описание конфликта или интеграции
-      description: Which Ultimate QOL module conflicts or what API hook/exemption do you need?
+      description: Which Ultimate QOL module conflicts, or what API hook/exemption do you need?
     validations:
       required: true
 
@@ -31,6 +52,7 @@ body:
     id: report
     attributes:
       label: Diagnostic Report (optional) / Отчёт совместимости (по желанию)
+      description: Paste the full report (or a Pastebin / Gist link) if reporting a conflict.
       render: text
     validations:
       required: false
