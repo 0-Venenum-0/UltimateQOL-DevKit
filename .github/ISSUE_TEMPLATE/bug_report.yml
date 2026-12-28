@@ -10,20 +10,53 @@ body:
         **Options → Mod Settings → Ultimate QOL → Compatibility → Copy Full Diagnostic Report**
         *(Настройки модов → Ultimate QOL → Совместимость → Скопировать полный отчёт)*
 
+        > **Crash or red error before Mod Settings can open?** Attach your `Player.log` (or a Pastebin / Gist link) in the report field below — the built-in capture starts after XML/load initialization.
+        > *(Если игра вылетает или краснит до открытия настроек — прикрепите `Player.log` или ссылку на него.)*
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area / Затронутая область
+      description: Helps triage the issue faster.
+      options:
+        - "Startup / Crash / XML Load"
+        - "UI / Settings / Compatibility Tab / Origins"
+        - "Cleaning / Doorways / Filth"
+        - "Kitchen / Food / Care / Autonomy"
+        - "Chair Ownership / Quick Orders / Night Owl"
+        - "Power Saving / Power Alerts"
+        - "Construction / Replace / Farming"
+        - "Hauling / Inventory / Storage / Stacks"
+        - "Medicine / Rescue / Tactical / Colony Flow"
+        - "Allow Tool Extra / Camera / Speed / Visuals"
+        - "Balance / Performance / Save Cleaner"
+        - "Unknown / Multiple / Other"
+    validations:
+      required: false
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod Version / Версия мода (optional)
+      description: Check Options → Mods → Ultimate QOL (e.g. 0.88.6). Also included if you paste a report.
+      placeholder: "0.88.6"
+    validations:
+      required: false
+
   - type: textarea
     id: description
     attributes:
       label: What happened? / Что произошло?
-      description: Briefly describe the bug and steps to reproduce.
-      placeholder: 'Example: When I clicked Mine connected on steel ore...'
+      description: Briefly describe the bug and steps to reproduce. Screenshots are also welcome.
+      placeholder: "Example: When I clicked Mine connected on steel ore..."
     validations:
       required: true
 
   - type: textarea
     id: report
     attributes:
-      label: Full Diagnostic Report / Полный отчёт совместимости
-      description: Paste the full report copied from the Compatibility tab (if too long for GitHub, paste a Pastebin / Gist link).
+      label: Full Diagnostic Report (or Player.log link) / Полный отчёт совместимости
+      description: Paste the full report copied from the Compatibility tab. If too long for GitHub (65k char limit) or for startup crashes, paste a Pastebin / Gist link or Player.log snippet.
       render: text
     validations:
       required: true
@@ -35,5 +68,5 @@ body:
       options:
         - label: I am using RimWorld 1.7 and the latest version of Ultimate QOL from Steam Workshop.
           required: false
-        - label: I attached the diagnostic report (or Pastebin link) above.
+        - label: I attached the diagnostic report (or Player.log / Pastebin link) above.
           required: false
