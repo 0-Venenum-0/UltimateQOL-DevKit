@@ -1,0 +1,57 @@
+name: Feature / Idea / Идея или предложение
+description: Suggest a new QoL feature or improvement for an existing module
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For quick chats, rough thoughts, or "would it be cool if..." ideas, **Discord (`#feedback`)** is usually faster.
+        *(Для быстрых обсуждений и сырых идей лучше заглянуть в Discord `#feedback`.)*
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / Категория
+      options:
+        - "New Module / Новый модуль"
+        - "Improvement to Existing Module / Улучшение текущего модуля"
+        - "Settings / UI / UX / Настройки и интерфейс"
+        - "API / DevKit / Modding Hooks"
+        - "Other / Другое"
+    validations:
+      required: true
+
+  - type: input
+    id: target_module
+    attributes:
+      label: Target Module (if applicable) / Целевой модуль
+      description: Module name or ID if this improves something already in 0.88.6.
+      placeholder: "Example: Chair Ownership, Contextual Cleaning, Power Saving"
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case / Какую задачу это решает?
+      description: Describe the annoyance or gameplay bottleneck in RimWorld.
+      placeholder: "Example: Pawns keep hauling ingredients to a stockpile right next to a full shelf..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / Предлагаемое решение
+      description: How should it behave, and are there any edge cases or save/balance concerns?
+      validations:
+        required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Check / Быстрая проверка
+      options:
+        - label: I checked CHANGELOG.md and existing modules to make sure this isn't already there or excluded (e.g. Stage 15).
+          required: false
