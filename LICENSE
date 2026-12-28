@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 Venenum
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "DevKit and Integration Examples"),
+to deal in the DevKit and Integration Examples without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the DevKit and Integration Examples, and to permit persons to
+whom the DevKit and Integration Examples are furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the DevKit and Integration Examples.
+
+---
+
+SCOPE NOTICE:
+This license applies EXCLUSIVELY to the documentation, integration guides, XML snippets,
+and example source code provided in the DevKit/ and Examples/ folders of this repository
+to facilitate third-party mod compatibility.
+
+This license DOES NOT grant any rights to decompile, redistribute, re-license, or claim
+ownership over the private runtime source code, compiled binaries, or custom artistic
+assets of the "Ultimate QOL" mod (PackageId: Venenum.UltimateQOL).
+
+THE DEVKIT AND INTEGRATION EXAMPLES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+THE DEVKIT OR THE USE OR OTHER DEALINGS IN THE DEVKIT.
