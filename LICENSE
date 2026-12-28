@@ -3,30 +3,55 @@ MIT License
 Copyright (c) 2026 Venenum
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "DevKit and Integration Examples"),
-to deal in the DevKit and Integration Examples without restriction, including without
-limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the DevKit and Integration Examples, and to permit persons to
-whom the DevKit and Integration Examples are furnished to do so, subject to the
-following conditions:
+of the DevKit documentation, integration guides, XML snippets, and example
+source code contained in the "DevKit/" and "Examples/" directories of this
+repository (collectively, the "Licensed Materials"), to deal in the Licensed
+Materials without restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Licensed Materials, and to permit persons to whom the Licensed Materials
+are furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the DevKit and Integration Examples.
+copies or substantial portions of the Licensed Materials.
 
----
+------------------------------------------------------------------------------
+SCOPE LIMITATION & EXCLUDED MATERIALS (PROPRIETARY MOD NOTICE)
+------------------------------------------------------------------------------
 
-SCOPE NOTICE:
-This license applies EXCLUSIVELY to the documentation, integration guides, XML snippets,
-and example source code provided in the DevKit/ and Examples/ folders of this repository
-to facilitate third-party mod compatibility.
+1. Scope of License.
+   This MIT License applies EXCLUSIVELY to the Licensed Materials provided in
+   this repository to facilitate third-party mod compatibility and integration
+   with "Ultimate QOL" (PackageId: Venenum.UltimateQOL).
 
-This license DOES NOT grant any rights to decompile, redistribute, re-license, or claim
-ownership over the private runtime source code, compiled binaries, or custom artistic
-assets of the "Ultimate QOL" mod (PackageId: Venenum.UltimateQOL).
+2. Excluded Materials.
+   Nothing in this license grants any right, license, or permission—express or
+   implied, by estoppel or otherwise—to:
+   - access, copy, decompile, disassemble, reverse engineer, modify, fork,
+     re-license, or redistribute the private runtime source code, compiled
+     binaries (.dll), or internal assets of the "Ultimate QOL" mod;
+   - use the custom artistic assets, icons, audio, localization files, or
+     proprietary game data distributed with "Ultimate QOL"; or
+   - claim ownership over, or misrepresent third-party projects as being
+     officially endorsed by, affiliated with, or published by Venenum or
+     "Ultimate QOL".
 
-THE DEVKIT AND INTEGRATION EXAMPLES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
-OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
-AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
-THE DEVKIT OR THE USE OR OTHER DEALINGS IN THE DEVKIT.
+   All rights not expressly granted under this license are strictly reserved
+   by the respective copyright holder(s).
+
+3. Trademarks & Third-Party Rights.
+   "Ultimate QOL" and associated project identifiers are used solely for
+   identification and compatibility purposes. RimWorld is a trademark of
+   Ludeon Studios. No rights to third-party trademarks or intellectual property
+   are granted herein.
+
+------------------------------------------------------------------------------
+DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+------------------------------------------------------------------------------
+
+THE LICENSED MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE LICENSED MATERIALS
+OR THE USE OR OTHER DEALINGS IN THE LICENSED MATERIALS.
