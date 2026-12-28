@@ -4,7 +4,7 @@
 [![API](https://img.shields.io/badge/API-1.3.0-green.svg)](DevKit/API_GUIDE.md)
 [![Workshop](https://img.shields.io/badge/Steam-Workshop%203865049272-orange.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272)
 
-[🇷🇺 Читать на русском](#-русский) | [🇬🇧 Read in English](#-english)
+[RU Читать на русском](#-русский) | [EN Read in English](#-english)
 
 ---
 
