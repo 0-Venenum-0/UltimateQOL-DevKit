@@ -17,8 +17,8 @@
 - **Страница в Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272
 - **Целевая версия:** RimWorld 1.7 (.NET 10 / Harmony 3 / Waylith)
 - **Руководства для разработчиков:**
-  - [🇷🇺 Полная русская документация по API и DevKit (API 1.3.0)](DevKit/API_GUIDE_RU.md)
-  - [🇬🇧 English API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
+  - [RU Полная русская документация по API и DevKit (API 1.3.0)](DevKit/API_GUIDE_RU.md)
+  - [EN English API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
 - **Готовые примеры кода:** папка [`Examples/`](Examples/)
 
 ### Замороженные контракты совместимости (`1.x`)
@@ -56,8 +56,8 @@ Official repository for modder documentation, integration examples, and issue tr
 - **Steam Workshop Page:** https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272
 - **Target Platform:** RimWorld 1.7 (.NET 10 / Harmony 3 / Waylith)
 - **Modder Guides:**
-  - [🇬🇧 English API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
-  - [🇷🇺 Russian API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE_RU.md)
+  - [EN English API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
+  - [RU Russian API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE_RU.md)
 - **Ready-to-Use Examples:** [`Examples/`](Examples/) directory
 
 ### Frozen Compatibility Guarantees (`1.x`)
