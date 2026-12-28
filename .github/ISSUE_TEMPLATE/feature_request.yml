@@ -45,8 +45,8 @@ body:
     attributes:
       label: Proposed Solution / Предлагаемое решение
       description: How should it behave, and are there any edge cases or save/balance concerns?
-      validations:
-        required: true
+    validations:
+      required: true
 
   - type: checkboxes
     id: checks
