@@ -1,3 +1,4 @@
+[API_GUIDE_RU.md](https://github.com/user-attachments/files/36976969/API_GUIDE_RU.md)
 # Ultimate QOL — Памятка для мододелов (API 1.3.0)
 
 - **PackageId мода:** `Venenum.UltimateQOL`
@@ -23,8 +24,9 @@
    - `DesignationDef`: `UQOL_HaulUrgently`, `UQOL_FinishOff`.
 4. **Режимы стульев `ChairAccessMode`**
    - Числа `0..7` сохраняются в сейвах игроков и не поменяются (новые режимы могут добавляться только с номерами `>= 8`).
-5. **Все 32 `ModuleId` (`UltimateQOLAPI.ModuleIds`)**
+5. **Все 31 актуальный `ModuleId` (`UltimateQOLAPI.ModuleIds`)**
    - Строковые ID модулей заморожены (они же используются в настройках игроков и в публичном API).
+   - **Устаревший псевдоним:** `ModuleIds.AllowToolExtra` (`"QoL.AllowToolExtra"`) помечен `[Obsolete]` после объединения в `"QoL.MassOrders"`, но продолжает работать как прозрачный прокси в `IsModuleActive`, `IsModuleYielded` и `IsModuleForceOverridden`.
 6. **Безопасность порядка загрузки и чужих ошибок**
    - Методы `Register*` можно вызывать **в любой момент** (до или после старта `Ultimate QOL`) — кэши сбрасываются сами, а `Balance.FireproofMetals` и `QoL.SmartPowerSaving` тут же подхватывают новые предметы.
    - Если код стороннего мода в правиле или событии упадёт с ошибкой, ошибка попадёт в лог один раз (`Log.ErrorOnce`), но не уронит ни `Ultimate QOL`, ни другие моды.
@@ -41,7 +43,7 @@
 | `exemptFromClearDoorways` | `bool` | `false` | Разрешает выкладывать и ронять предметы в эту дверь/арку (`QoL.ClearDoorways`). |
 | `exemptFromContextualCleaning` | `bool` | `false` | Запрещает пешкам убирать комнату перед/после работы на этом станке или кровати (`QoL.SmartCleaning`). |
 | `exemptFromLightsOut` | `bool` | `false` | Запрещает автоматически выключать эту лампу или переводить прибор в ожидание (`QoL.SmartPowerSaving`). |
-| `exemptFromInventoryHauling` | `bool` | `false` | Запрещает убирать этот предмет в инвентарь при переноске и стройке (`QoL.SmartHaulingAndInventory`, `QoL.SmartReplaceAndBuild`). |
+| `exemptFromInventoryHauling` | `bool` | `false` | Запрещает убирать этот предмет в инвентарь при переноске, стройке и прерывании задач (`QoL.SmartHaulingAndInventory`, `QoL.SmartReplaceAndBuild`, `QoL.SmartKitchenAndFood`). |
 | `exemptFromChairOwnership` | `bool` | `false` | Исключает это сиденье из кнопок доступа и проверок `QoL.ChairOwnership`. |
 
 Пример в XML:
@@ -105,12 +107,13 @@ public static class MyMod_UQOLBridge
 ### Замороженные ID модулей (`UltimateQOLAPI.ModuleIds.*`)
 
 **QoL и ИИ:**
-- `UnlockThreatSpeed` (`"QoL.UnlockThreatSpeed"`) — снятие замедления при угрозах
+- `UnlockThreatSpeed` (`"QoL.UnlockThreatSpeed"`) — снятие замедления при угрозах (4 режима + синхронная автопауза)
 - `HideFloatingIcons` (`"QoL.HideFloatingIcons"`) — скрытие иконок (Zzz, кресты, сердечки, облачка)
 - `ClearDoorways` (`"QoL.ClearDoorways"`) — свободные дверные проёмы
 - `NaturalFilthCleanup` (`"QoL.NaturalFilthCleanup"`) — смывание грязи дождём и сроком жизни
 - `SmartCleaning` (`"QoL.SmartCleaning"`) — скорость, приоритет, зоны и контекстная уборка
-- `MassOrders` (`"QoL.MassOrders"`) — «Разрешить всё» (`Shift+U`) + трупы животных
+- `MassOrders` (`"QoL.MassOrders"`) — «Разрешить всё» (`Shift+U`), Срочно перенести, Выбрать похожие (`200–9999`), Добыть жилу, Добить + трупы животных (без агриоза/гнилья)
+- `AllowToolExtra` *(Obsolete)* (`"QoL.AllowToolExtra"`) — объединён в `QoL.MassOrders`, старый ID поддерживается как прокси для проверок статуса
 - `SmartKitchenAndFood` (`"QoL.SmartKitchenAndFood"`) — точное отравление стопок, скоропортящееся, умная кухня
 - `SmartCareAndAutonomy` (`"QoL.SmartCareAndAutonomy"`) — забота о больных, воздух, укрытие, наркополитика, сон/досуг, DBH
 - `IgnorePassersBy` (`"QoL.IgnorePassersBy"`) — игнорирование прохожих при стройке
@@ -127,7 +130,6 @@ public static class MyMod_UQOLBridge
 - `SmartMedicineAndRescue` (`"QoL.SmartMedicineAndRescue"`) — стабилизация, перенос раненых, спасение, умные аптечки, перевязка
 - `TacticalCombatAndSafety` (`"QoL.TacticalCombatAndSafety"`) — боевые позиции, «Найти и уничтожить», успокоение срывов, тушение перекатом
 - `SmartBehaviorAndColony` (`"QoL.SmartBehaviorAndColony"`) — авто-исследование, спальные мешки, вечеринки, вход караванов, семья
-- `AllowToolExtra` (`"QoL.AllowToolExtra"`) — Срочно перенести, Выбрать похожие, Добыть жилу, Добить
 - `CameraSpeedAndControls` (`"QoL.CameraSpeedAndControls"`) — 4x скорость, зум камеры, слежение, дальность оружия, обратные команды
 - `VisualIndicatorsAndColors` (`"QoL.VisualIndicatorsAndColors"`) — цифры урона, цвета качества/черт, переполнение нужд, полоска настроения
 - `UIPolishAndAlerts` (`"QoL.UIPolishAndAlerts"`) — сдвиг сообщений, рост навыков, мод-источник, скрытие панели ресурсов
@@ -147,7 +149,7 @@ public static class MyMod_UQOLBridge
 - `RegisterLightsOutExempt(string thingDefName)`
 - `RegisterClearDoorwaysExempt(string thingDefName)`
 - `RegisterContextualCleaningExempt(string thingDefName)`
-- `RegisterInventoryHaulExempt(string thingDefName)`
+- `RegisterInventoryHaulExempt(string thingDefName)` *(учитывается в `SmartHaulingAndInventory`, `SmartReplaceAndBuild`, `SmartKitchenAndFood`)*
 - `RegisterChairOwnershipExempt(string thingDefName)`
 
 ### События массовых приказов и API сидений (`ChairOwnership`)
