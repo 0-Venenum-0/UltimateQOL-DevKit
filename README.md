@@ -14,15 +14,15 @@
 
 Официальный репозиторий документации для мододелов, примеров интеграции и трекера обратной связи мода **Ultimate QOL** (`PackageId: Venenum.UltimateQOL`).
 
-> **Важно:** мод находится в **бете не просто так** — полноценное тестирование всех 32 модулей, связок и сторонних модлистов **не проводилось**. Возможны баги, конфликты, поломки логики и проблемы с сохранениями; делайте бэкапы перед установкой.
+> **Статус публичной беты:** Мод находится на этапе открытого тестирования и активной полировки. Схема настроек защищена миграциями, а код написан с нуля без заимствований, однако из-за огромного разнообразия сторонних сборок модов возможны шероховатости. Рекомендуем делать бэкапы сохранений перед экспериментами.
 
-> **Обратите внимание:** данный репозиторий намеренно содержит только документацию по API, шаблоны интеграции для других авторов, историю обновлений и формы для багрепортов. Приватный исходный код рантайма мода здесь не публикуется.
+> **Обратите внимание:** данный репозиторий намеренно содержит документацию по API, шаблоны интеграции для других авторов, историю обновлений и формы для багрепортов. Приватный исходный код рантайма мода здесь не публикуется.
 
 - **Страница в Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272
 - **Discord-сервер:** https://discord.gg/33n8GmnjsR (канал `#feedback` для живого общения и предложений)
-- **Текущая версия:** `0.88.6 Beta` — 32 модуля (88 базовых модов / 100 с учётом отдельных RU-переводов)
+- **Текущая версия:** `0.88.6 Beta` — 32 модуля (заменяет 88 базовых модов / 100 с учётом отдельных RU-переводов)
 - **Целевая платформа:** RimWorld 1.7 (.NET 10 / Harmony 3 / Waylith)
-- **История изменений и известные ограничения:** [`CHANGELOG.md`](CHANGELOG.md)
+- **История изменений:** [`CHANGELOG_RU.md`](CHANGELOG_RU.md) (или [`CHANGELOG.md`](CHANGELOG.md) на английском)
 - **Руководства для разработчиков:**
   - [🇷🇺 RU — Полная документация по API и DevKit (API 1.3.0)](DevKit/API_GUIDE_RU.md)
   - [🇺🇸 EN — API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
@@ -44,12 +44,11 @@
 - **Публичный C# API:** `UltimateQOL.API.UltimateQOLAPI`, константы `UltimateQOLAPI.ModuleIds` и перечисление режимов стульев `ChairAccessMode` (числовые значения `0..7` зафиксированы в сохранениях).
 - **Имена Def в сохранениях:** `JobDef`, `WorkGiverDef` и `DesignationDef`, перечисленные в [руководстве по API](DevKit/API_GUIDE_RU.md).
 
-### Статус беты и известные ограничения
+### Статус разработки и ограничения
 
-- Публичная бета без полного QA-прогона: баги и странное поведение — норма для текущей стадии.
-- **Этап 15** (тяжёлые модули по энергосистемам/верстакам) вынесен отдельно и **не входит** в текущую сборку `0.88.6`.
-- Пустые Issues отключены — используйте готовые формы ниже (для идей есть отдельный шаблон, а не багрепорт).
-- Перед открытием новой темы загляните в [`CHANGELOG.md`](CHANGELOG.md) — возможно, ошибка уже исправлена в свежем патче.
+- **Этап 15** (тяжёлые модули по энергосистемам и улучшению верстаков) вынесен в отдельную ветку и **не входит** в текущую сборку `0.88.6 Beta`.
+- Пустые Issues отключены — пожалуйста, используйте готовые структурированные формы ниже.
+- Перед открытием темы загляните в [`CHANGELOG_RU.md`](CHANGELOG_RU.md) — возможно, нюанс уже учтён или описан.
 
 ### Обратная связь, обсуждение и багрепорты
 
@@ -62,10 +61,10 @@
 
 #### Как прикрепить диагностический отчёт в 1 клик:
 1. В игре перейдите в: **Настройки → Настройки модов → Ultimate QOL → Совместимость**.
-2. Нажмите кнопку **«Скопировать полный отчёт»** — в буфер обмена скопируются состояния всех 32 модулей, журнал ошибок, трассировка последних 30 действий, снимок текущей сцены, радар пересечений Harmony, портативная строка настроек `UQOL_CFG_V1:...` и активный список модов.
-3. Вставьте содержимое буфера в тему на GitHub или отправьте в канал `#feedback` в Discord!
+2. Нажмите кнопку **«Скопировать полный отчёт»** — в буфер обмена скопируются статусы всех 32 модулей, перехваченные ошибки, трассировка действий, радар пересечений Harmony, строка настроек `UQOL_CFG_V1:...` и список модов.
+3. Вставьте содержимое буфера в тему на GitHub или отправьте в канал `#feedback` в Discord.
 
-> **Приватность:** отчёт **не** содержит имени пользователя ОС, путей на диске, токенов или личных файлов — его безопасно публиковать в открытых темах.
+> **Приватность:** отчёт **не** содержит имени пользователя ОС, путей на диске, паролей или личных данных — его безопасно публиковать в открытых темах.
 
 ---
 
@@ -73,15 +72,15 @@
 
 Official repository for modder documentation, integration examples, and issue tracking for **Ultimate QOL** (`PackageId: Venenum.UltimateQOL`).
 
-> **Important:** This mod is in **beta for a reason** — full QA and broad compatibility testing across all 32 modules and third-party modlists **has not been performed**. Expect bugs, conflicts, edge-case breakage, and save risks; back up your saves.
+> **Public Beta Status:** The mod is in active open beta. Settings schema is protected via versioned migrations and all code is clean-room authored for RimWorld 1.7. However, due to complex mod interactions, edge-case quirks are possible; regular save backups are recommended.
 
 > **Note:** This repository intentionally contains only modder documentation, integration examples, changelog notes, and issue templates — not the mod's private runtime source code.
 
 - **Steam Workshop Page:** https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272
 - **Discord Community:** https://discord.gg/33n8GmnjsR (`#feedback` channel for discussions and ideas)
-- **Current Version:** `0.88.6 Beta` — 32 modules (88 standalone mods / 100 counting separate RU translations)
+- **Current Version:** `0.88.6 Beta` — 32 modules (replaces 88 standalone mods / 100 counting separate RU translations)
 - **Target Platform:** RimWorld 1.7 (.NET 10 / Harmony 3 / Waylith)
-- **Changelog & Known Limitations:** [`CHANGELOG.md`](CHANGELOG.md)
+- **Changelog:** [`CHANGELOG.md`](CHANGELOG.md) (or [`CHANGELOG_RU.md`](CHANGELOG_RU.md) in Russian)
 - **Modder Guides:**
   - [🇺🇸 EN — API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE.md)
   - [🇷🇺 RU — Russian API & DevKit Guide (API 1.3.0)](DevKit/API_GUIDE_RU.md)
@@ -103,12 +102,11 @@ Mod authors integrating with `Venenum.UltimateQOL` can rely on these contracts r
 - **Public C# API:** `UltimateQOL.API.UltimateQOLAPI`, `UltimateQOLAPI.ModuleIds` constants, and `ChairAccessMode` enum (underlying integer values `0..7` are frozen for save stability).
 - **Saved DefNames:** All `JobDef`, `WorkGiverDef`, and `DesignationDef` identifiers documented in the [API Guide](DevKit/API_GUIDE.md).
 
-### Beta Status & Known Notes
+### Development Status & Scope
 
-- Public beta without full QA coverage: rough edges and regressions are expected.
-- **Stage 15** (heavy workbench/power modules) is kept separate and is **not included** in `0.88.6`.
-- Blank issues are disabled; use the structured forms below (ideas have their own template instead of reusing bug reports).
-- Before filing a new issue, check [`CHANGELOG.md`](CHANGELOG.md) to see if it was already addressed in a recent patch.
+- **Stage 15** (heavy power grid and workbench suite) is maintained in a separate branch and is **not included** in `0.88.6 Beta`.
+- Blank issues are disabled; please use the structured templates below.
+- Before filing an issue, check [`CHANGELOG.md`](CHANGELOG.md) to see if your point is already known or addressed.
 
 ### Feedback, Discussions & Issues
 
@@ -121,7 +119,7 @@ Mod authors integrating with `Venenum.UltimateQOL` can rely on these contracts r
 
 #### How to attach the 1-click diagnostic report:
 1. In-game, navigate to: **Options → Mod Settings → Ultimate QOL → Compatibility**.
-2. Click **Copy Full Diagnostic Report** — this copies the statuses of all 32 modules, captured runtime errors, the last 30 action traces, a scene snapshot, Harmony patch overlaps, the portable `UQOL_CFG_V1:...` config string, and the active mod load order.
-3. Paste your clipboard directly into a GitHub issue or drop it into the `#feedback` channel on Discord!
+2. Click **Copy Full Diagnostic Report** — this copies statuses of all 32 modules, captured errors, action traces, Harmony overlaps, the `UQOL_CFG_V1:...` config string, and active mod load order.
+3. Paste directly into a GitHub issue or drop it into `#feedback` on Discord.
 
-> **Privacy:** The report contains **no** OS usernames, local file paths, tokens, or personal files — it is safe to share publicly.
+> **Privacy:** The report contains **no** OS usernames, local paths, credentials, or personal files — it is safe to share publicly.
