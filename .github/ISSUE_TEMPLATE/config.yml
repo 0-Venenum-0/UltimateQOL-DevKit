@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: GitHub Discussions (Community & Ideas)
+    url: https://github.com/0-Venenum-0/UltimateQOL-DevKit/discussions
+    about: Open discussions, informal Q&A, and community brainstorming / Открытые обсуждения, вопросы и свободные идеи.
   - name: Discord Community (#feedback)
     url: https://discord.gg/33n8GmnjsR
-    about: Questions, live discussion, quick checks, and feedback / Вопросы, обсуждение и живая связь.
+    about: Live chat, quick troubleshooting, and feedback channel / Живое общение, быстрая помощь и канал предложений.
   - name: Steam Workshop Page
     url: https://steamcommunity.com/sharedfiles/filedetails/?id=3865049272
-    about: Mod description, updates, and downloads / Описание мода, обновления и загрузка.
+    about: Mod page, player ratings, downloads, and announcements / Страница мода, отзывы, загрузка и анонсы.
