@@ -6,15 +6,18 @@ body:
   - type: markdown
     attributes:
       value: |
-        For quick chats, rough thoughts, or "would it be cool if..." ideas, **Discord (`#feedback`)** is usually faster.
-        *(Для быстрых обсуждений и сырых идей лучше заглянуть в Discord `#feedback`.)*
+        💡 **Prefer an open discussion or community poll?** You can also share your ideas directly in our [**GitHub Discussions**](https://github.com/0-Venenum-0/UltimateQOL-DevKit/discussions) or on **Discord (`#feedback`)**!
+        *(Для открытых голосований и свободных обсуждений можно также создать тему в [GitHub Discussions](https://github.com/0-Venenum-0/UltimateQOL-DevKit/discussions) или заглянуть в Discord `#feedback`.)*
 
   - type: dropdown
     id: category
     attributes:
       label: Category / Категория
       options:
-        - "New Module / Новый модуль"
+        - "QoL & AI / QoL и ИИ"
+        - "Balance & Rules / Баланс и правила"
+        - "Cheats & Tweaks / Читы и послабления"
+        - "Performance / Производительность"
         - "Improvement to Existing Module / Улучшение текущего модуля"
         - "Settings / UI / UX / Настройки и интерфейс"
         - "API / DevKit / Modding Hooks"
@@ -26,8 +29,8 @@ body:
     id: target_module
     attributes:
       label: Target Module (if applicable) / Целевой модуль
-      description: Module name or ID if this improves something already in 0.88.6.
-      placeholder: "Example: Chair Ownership, Contextual Cleaning, Power Saving"
+      description: Module name or ID if this improves an existing feature.
+      placeholder: "Example: Mass Orders, Chair Ownership, Smart Cleaning, Power Saving"
     validations:
       required: false
 
@@ -53,5 +56,5 @@ body:
     attributes:
       label: Quick Check / Быстрая проверка
       options:
-        - label: I checked CHANGELOG.md and existing modules to make sure this isn't already there or excluded (e.g. Stage 15).
+        - label: I checked the changelog and existing modules to make sure this isn't already there or excluded (e.g. Stage 15).
           required: false
