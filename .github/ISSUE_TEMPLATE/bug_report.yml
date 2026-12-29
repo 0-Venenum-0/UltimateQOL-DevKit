@@ -21,14 +21,18 @@ body:
       options:
         - "Startup / Crash / XML Load"
         - "UI / Settings / Compatibility Tab / Origins"
+        - "Speed Control / Threat Slowdown"
         - "Cleaning / Doorways / Filth"
-        - "Kitchen / Food / Care / Autonomy"
-        - "Chair Ownership / Quick Orders / Night Owl"
+        - "Mass Orders & Allow Tool / Dead Animals"
+        - "Kitchen / Food Stacks / Perishables"
+        - "Care / Recreation & Autonomy"
+        - "Passers-By / Chair Ownership"
+        - "Night Owl Schedule / Quick Commands"
         - "Power Saving / Power Alerts"
         - "Construction / Replace / Farming"
         - "Hauling / Inventory / Storage / Stacks"
-        - "Medicine / Rescue / Tactical / Colony Flow"
-        - "Allow Tool Extra / Camera / Speed / Visuals"
+        - "Medicine & Rescue / Tactical / Colony Flow"
+        - "Camera / Speed 4x / Visuals & UI Polish"
         - "Balance / Performance / Save Cleaner"
         - "Unknown / Multiple / Other"
     validations:
@@ -38,8 +42,8 @@ body:
     id: mod_version
     attributes:
       label: Mod Version / Версия мода (optional)
-      description: Check Options → Mods → Ultimate QOL (e.g. 0.88.6). Also included if you paste a report.
-      placeholder: "0.88.6"
+      description: Check Options → Mods → Ultimate QOL (e.g. 0.89.3.46). Also automatically included in the report.
+      placeholder: "0.89.3.46"
     validations:
       required: false
 
