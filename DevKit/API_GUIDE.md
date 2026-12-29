@@ -1,4 +1,3 @@
-[API_GUIDE.md](https://github.com/user-attachments/files/36976962/API_GUIDE.md)
 # Ultimate QOL — Modder DevKit & Integration Guide (API 1.3.0)
 
 - **PackageId:** `Venenum.UltimateQOL`
@@ -25,8 +24,7 @@ If you integrate your mod with Ultimate QOL, the following contracts are **stric
 4. **`ChairAccessMode` Enum Values**
    - Underlying integer values `0..7` are persisted in player saves and will never be renumbered. Future modes, if any, will only be appended at `>= 8`.
 5. **Module IDs (`UltimateQOLAPI.ModuleIds`)**
-   - All 31 active `ModuleId` strings are frozen (used both in player settings and public API). If a module is ever split or reorganized internally, legacy IDs remain supported via migrations/queries.
-   - **Legacy alias:** `ModuleIds.AllowToolExtra` (`"QoL.AllowToolExtra"`) is marked `[Obsolete]` after being merged into `"QoL.MassOrders"`, and remains supported as a transparent status proxy in `IsModuleActive`, `IsModuleYielded`, and `IsModuleForceOverridden`.
+   - All 32 `ModuleId` strings are frozen (used both in player settings and public API). If a module is ever split or reorganized internally, legacy IDs remain supported via migrations/queries.
 6. **C# API Lifecycle & Error Isolation**
    - All `Register*` methods are **order-independent and thread-safe**: you may call them in a `Mod` constructor, a `[StaticConstructorOnStartup]` static constructor, or after `UltimateQOLBootstrap`. Late registrations automatically invalidate internal caches and trigger live re-application for `Def`-mutating/caching modules (`Balance.FireproofMetals`, `QoL.SmartPowerSaving`).
    - All callbacks (`RegisterChairAccessRule`, `RegisterChairMenuOptionProvider`, `OnAllowEverythingExecuted`, `OnChairAccessChanged`) are individually wrapped in exception guards; an exception in one external handler is logged via `Log.ErrorOnce` and never breaks Ultimate QOL or other subscribers.
@@ -45,7 +43,7 @@ Add `UltimateQOL.API.UQOLModExtension` to any `ThingDef` with `MayRequire="Venen
 | `exemptFromClearDoorways` | `bool` | `false` | Allows dropping/placing items on this door/gate tile (useful for custom archways or pass-through gates). |
 | `exemptFromContextualCleaning` | `bool` | `false` | Prevents `QoL.SmartCleaning` from inserting room-cleaning steps before/after using this workbench or bed. |
 | `exemptFromLightsOut` | `bool` | `false` | Prevents `QoL.SmartPowerSaving` from turning off this lamp or putting this device into standby. |
-| `exemptFromInventoryHauling` | `bool` | `false` | Prevents `QoL.SmartHaulingAndInventory`, `QoL.SmartReplaceAndBuild`, and `QoL.SmartKitchenAndFood` from stashing this item in pawn inventory. |
+| `exemptFromInventoryHauling` | `bool` | `false` | Prevents `QoL.SmartHaulingAndInventory` and `QoL.SmartReplaceAndBuild` from stashing this item in pawn inventory. |
 | `exemptFromChairOwnership` | `bool` | `false` | Excludes this sittable building from `QoL.ChairOwnership` gizmos, inspect lines, and reservation checks. |
 
 ### XML Example
@@ -139,13 +137,12 @@ Use `UltimateQOLAPI.ModuleIds.*` constants in C# to avoid typos:
 #### QoL & AI (`ModuleCategory.QoL`)
 | Constant (`ModuleIds.*`) | Frozen String ID | Scope |
 |---|---|---|
-| `UnlockThreatSpeed` | `"QoL.UnlockThreatSpeed"` | Unlocks 2x/3x speed during threats (4 modes + synced pause selector) |
+| `UnlockThreatSpeed` | `"QoL.UnlockThreatSpeed"` | Unlocks 2x/3x speed during threats |
 | `HideFloatingIcons` | `"QoL.HideFloatingIcons"` | Hides sleep Zzz / healing crosses / hearts / bubbles |
 | `ClearDoorways` | `"QoL.ClearDoorways"` | Prevents dropping items inside door tiles |
 | `NaturalFilthCleanup` | `"QoL.NaturalFilthCleanup"` | Rain/snow washing & max filth lifetime |
 | `SmartCleaning` | `"QoL.SmartCleaning"` | Cleaning speed, room/zone priorities, contextual cleaning |
-| `MassOrders` | `"QoL.MassOrders"` | Allow All (`Shift+U`), Haul Urgently, Select Similar (`200–9999`), Mine Connected, Finish Off, auto-allow dead wild/hostile animals (skipping Scaria/rotten) |
-| `AllowToolExtra` *(Obsolete)* | `"QoL.AllowToolExtra"` | Merged into `QoL.MassOrders`; legacy ID remains supported by status queries |
+| `MassOrders` | `"QoL.MassOrders"` | Allow All (`Shift+U`) + auto-allow dead wild/hostile animals |
 | `SmartKitchenAndFood` | `"QoL.SmartKitchenAndFood"` | Food poison stack math, perishables, smart kitchen & inventory stash |
 | `SmartCareAndAutonomy` | `"QoL.SmartCareAndAutonomy"` | Sick care gifts, outdoor joy, sheltering, mood/drug/sleep autonomy |
 | `IgnorePassersBy` | `"QoL.IgnorePassersBy"` | Prevents passers-by from blocking construction |
@@ -162,6 +159,7 @@ Use `UltimateQOLAPI.ModuleIds.*` constants in C# to avoid typos:
 | `SmartMedicineAndRescue` | `"QoL.SmartMedicineAndRescue"` | Field stabilize, injured carry, urgent rescue, smart med tier, re-tend |
 | `TacticalCombatAndSafety` | `"QoL.TacticalCombatAndSafety"` | Defensive positions, Search & Destroy, Snap Out, Stop/Drop/Roll |
 | `SmartBehaviorAndColony` | `"QoL.SmartBehaviorAndColony"` | Auto next research, bedroll preference, manual parties, Caravan Enter Here, invite relatives |
+| `AllowToolExtra` | `"QoL.AllowToolExtra"` | Haul Urgently, Select Similar, Mine Connected, Finish Off |
 | `CameraSpeedAndControls` | `"QoL.CameraSpeedAndControls"` | 4x speed (`4`), camera zoom bounds, Follow Me (`Home`), Range Finder (`R`), Reverse Commands |
 | `VisualIndicatorsAndColors` | `"QoL.VisualIndicatorsAndColors"` | Damage numbers, quality/trait colors, need overflow badge, portrait mood bar |
 | `UIPolishAndAlerts` | `"QoL.UIPolishAndAlerts"` | Message Y-offset, Level Up alerts, Def mod source in Info Card, hide resource readout |
@@ -190,7 +188,7 @@ All lookups use exact `StringComparer.Ordinal` matching against `ThingDef.defNam
 - `RegisterLightsOutExempt(string thingDefName)` -> `QoL.SmartPowerSaving`
 - `RegisterClearDoorwaysExempt(string thingDefName)` -> `QoL.ClearDoorways`
 - `RegisterContextualCleaningExempt(string thingDefName)` -> `QoL.SmartCleaning`
-- `RegisterInventoryHaulExempt(string thingDefName)` -> `QoL.SmartHaulingAndInventory`, `QoL.SmartReplaceAndBuild`, `QoL.SmartKitchenAndFood`
+- `RegisterInventoryHaulExempt(string thingDefName)` -> `QoL.SmartHaulingAndInventory`, `QoL.SmartReplaceAndBuild`
 - `RegisterChairOwnershipExempt(string thingDefName)` -> `QoL.ChairOwnership`
 
 ---
